@@ -23,7 +23,8 @@ elm/
     └── algorithms/        # Algoritmos puros
         ├── naive_sort/    # Selection / Bubble / Insertion — elm-test
         ├── data_structures_basics/  # LinkedList / Stack / Queue — elm-test
-        └── data_structures_advanced/  # BinaryTree / Graph — elm-test
+        ├── data_structures_advanced/  # BinaryTree / Graph — elm-test
+        └── efficient_sort/  # Quick / Merge / Heap / Red-black tree — elm-test
 ```
 
 ---
@@ -39,6 +40,7 @@ elm/
 | Naive Sort | [`core/algorithms/naive_sort/`](core/algorithms/naive_sort/) | Pattern matching sobre listas, recursión estructural, bandera `swapped` como valor de retorno | ✅ Completado |
 | Data Structures Basics | [`core/algorithms/data_structures_basics/`](core/algorithms/data_structures_basics/) | Tipos algebraicos recursivos, `Node` compartido, `LinkedList`/`Stack`/`Queue` inmutables, `Maybe` en extracciones | ✅ Completado |
 | Data Structures Advanced | [`core/algorithms/data_structures_advanced/`](core/algorithms/data_structures_advanced/) | ADT recursivos jerárquicos, composición de `Node`, `TreeNode`/`BinaryTree` (BST), `GraphNode`/`Graph` (adyacencias canónicas ordenadas) | ✅ Completado |
+| Efficient Sort | [`core/algorithms/efficient_sort/`](core/algorithms/efficient_sort/) | `quickSort`/`mergeSort`/`heapSort`/`redBlackTreeSort` con `Maybe (List Int)`, heap plano en `Array` persistente, árbol LLRB 2-3 con contador por clave, superficie de inspección | ✅ Completado |
 
 ---
 
@@ -48,7 +50,7 @@ elm/
 # Instalar Elm CLI
 npm install -g elm
 
-# Instalar elm-test (para unit_test, numbers, naive_sort, data_structures_basics y data_structures_advanced)
+# Instalar elm-test (para unit_test, numbers, naive_sort, data_structures_basics, data_structures_advanced y efficient_sort)
 npm install -g elm-test
 ```
 
@@ -102,6 +104,13 @@ elm-test
 
 ```bash
 cd core/algorithms/data_structures_advanced
+elm-test
+```
+
+### Efficient Sort (tests)
+
+```bash
+cd core/algorithms/efficient_sort
 elm-test
 ```
 
